@@ -28,8 +28,6 @@ subdomains exist.
 - [timelines](https://timelines.issarice.com/): Timelines Wiki, a wiki hosting timelines
   on various topics
 - [files](https://files.issarice.com/): place for hosting random files
-- [exp](https://exp.issarice.com/): place for hosting experimental stuff that I
-  don't care about being available for the long-term
 - [aiwatch](https://aiwatch.issarice.com/): AI Watch, a website for tracking the AI
   safety field
 - [orgwatch](https://orgwatch.issarice.com/): Org Watch, a website for tracking various
@@ -40,7 +38,6 @@ subdomains exist.
 
 Here are some activity feeds that track what I've been working on:
 
-- My [contributions to the Issawiki](https://wiki.issarice.com/wiki/Special:Contributions/Issa) ([page creations](https://wiki.issarice.com/index.php?limit=50&title=Special%3AContributions&contribs=user&target=Issa&namespace=&tagfilter=&newOnly=1))
 - My GitHub [contribution activity](https://github.com/riceissa), including my
   [commits to this website's
   repository](https://github.com/riceissa/issarice.com/commits/master)
